@@ -1,5 +1,5 @@
 const mongoose = require('mongoose');
-
+    // mogoose connections my first one 
 mongoose.connect('mongodb://localhost:27017/myDatabaseName', {
     useNewUrlParser: true,
     useUnifiedTopology: true
